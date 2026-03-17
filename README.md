@@ -34,8 +34,5 @@ Ce projet respecte le flux unidirectionnel des données et démontre l'utilisati
 <img width="323" height="486" alt="Image" src="https://github.com/user-attachments/assets/d8b6a63a-f64e-469d-9e88-da70849b902d" />
 
 
-##  Comment lancer le projet localement
 
-1. Cloner le dépôt :
-   ```bash
-   git clone [https://github.com/rayan-sedaoui/TP2_REACT.git](https://github.com/rayan-sedaoui/TP2_REACT.git)
+
